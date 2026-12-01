@@ -23,6 +23,7 @@ LeetCode &amp; Geeks for Geeks
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Perfectionist0001/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Perfectionist0001/DSA/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Perfectionist0001/DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [1201-ugly-number-iii](https://github.com/Perfectionist0001/DSA/tree/master/1201-ugly-number-iii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Perfectionist0001/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Perfectionist0001/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/Perfectionist0001/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -347,6 +348,7 @@ LeetCode &amp; Geeks for Geeks
 | [0268-missing-number](https://github.com/Perfectionist0001/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Perfectionist0001/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0456-132-pattern](https://github.com/Perfectionist0001/DSA/tree/master/0456-132-pattern) |
+| [1201-ugly-number-iii](https://github.com/Perfectionist0001/DSA/tree/master/1201-ugly-number-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/Perfectionist0001/DSA/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [3934-smallest-unique-subarray](https://github.com/Perfectionist0001/DSA/tree/master/3934-smallest-unique-subarray) |
 ## Stack
@@ -582,6 +584,7 @@ LeetCode &amp; Geeks for Geeks
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Perfectionist0001/DSA/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/Perfectionist0001/DSA/tree/master/1201-ugly-number-iii) |
 ## Database
 |  |
 | ------- |
@@ -600,6 +603,7 @@ LeetCode &amp; Geeks for Geeks
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/Perfectionist0001/DSA/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/Perfectionist0001/DSA/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Perfectionist0001/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Design
 |  |
@@ -652,4 +656,20 @@ LeetCode &amp; Geeks for Geeks
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Perfectionist0001/DSA/tree/master/3934-smallest-unique-subarray) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Perfectionist0001/DSA/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Perfectionist0001/DSA/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Perfectionist0001/DSA/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/Perfectionist0001/DSA/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
