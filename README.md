@@ -218,6 +218,7 @@ LeetCode &amp; Geeks for Geeks
 | [0938-range-sum-of-bst](https://github.com/Perfectionist0001/DSA/tree/master/0938-range-sum-of-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Perfectionist0001/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1202-smallest-string-with-swaps](https://github.com/Perfectionist0001/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Perfectionist0001/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Perfectionist0001/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Perfectionist0001/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Breadth-First Search
@@ -240,6 +241,7 @@ LeetCode &amp; Geeks for Geeks
 | [0994-rotting-oranges](https://github.com/Perfectionist0001/DSA/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Perfectionist0001/DSA/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1202-smallest-string-with-swaps](https://github.com/Perfectionist0001/DSA/tree/master/1202-smallest-string-with-swaps) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Perfectionist0001/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1765-map-of-highest-peak](https://github.com/Perfectionist0001/DSA/tree/master/1765-map-of-highest-peak) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Perfectionist0001/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 ## Union-Find
@@ -569,6 +571,7 @@ LeetCode &amp; Geeks for Geeks
 | [0210-course-schedule-ii](https://github.com/Perfectionist0001/DSA/tree/master/0210-course-schedule-ii) |
 | [0547-number-of-provinces](https://github.com/Perfectionist0001/DSA/tree/master/0547-number-of-provinces) |
 | [0743-network-delay-time](https://github.com/Perfectionist0001/DSA/tree/master/0743-network-delay-time) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Perfectionist0001/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Perfectionist0001/DSA/tree/master/1971-find-if-path-exists-in-graph) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Perfectionist0001/DSA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 | [2076-process-restricted-friend-requests](https://github.com/Perfectionist0001/DSA/tree/master/2076-process-restricted-friend-requests) |
@@ -576,6 +579,7 @@ LeetCode &amp; Geeks for Geeks
 |  |
 | ------- |
 | [0210-course-schedule-ii](https://github.com/Perfectionist0001/DSA/tree/master/0210-course-schedule-ii) |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Perfectionist0001/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1976-number-of-ways-to-arrive-at-destination](https://github.com/Perfectionist0001/DSA/tree/master/1976-number-of-ways-to-arrive-at-destination) |
 ## Shortest Path
 |  |
@@ -679,4 +683,8 @@ LeetCode &amp; Geeks for Geeks
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Perfectionist0001/DSA/tree/master/1201-ugly-number-iii) |
+## Directed Acyclic Graph
+|  |
+| ------- |
+| [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Perfectionist0001/DSA/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 <!---LeetCode Topics End-->
