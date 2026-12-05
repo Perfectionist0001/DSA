@@ -169,6 +169,7 @@ LeetCode &amp; Geeks for Geeks
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Perfectionist0001/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Perfectionist0001/DSA/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Perfectionist0001/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Perfectionist0001/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Perfectionist0001/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
@@ -380,6 +381,7 @@ LeetCode &amp; Geeks for Geeks
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/Perfectionist0001/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Perfectionist0001/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/Perfectionist0001/DSA/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Perfectionist0001/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -431,6 +433,7 @@ LeetCode &amp; Geeks for Geeks
 | [2073-time-needed-to-buy-tickets](https://github.com/Perfectionist0001/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Perfectionist0001/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [3360-stone-removal-game](https://github.com/Perfectionist0001/DSA/tree/master/3360-stone-removal-game) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/Perfectionist0001/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
 |  |
 | ------- |
