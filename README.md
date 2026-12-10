@@ -128,6 +128,7 @@ LeetCode &amp; Geeks for Geeks
 | [2073-time-needed-to-buy-tickets](https://github.com/Perfectionist0001/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Perfectionist0001/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2256-minimum-average-difference](https://github.com/Perfectionist0001/DSA/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Perfectionist0001/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Perfectionist0001/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Perfectionist0001/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2784-check-if-array-is-good](https://github.com/Perfectionist0001/DSA/tree/master/2784-check-if-array-is-good) |
@@ -347,6 +348,7 @@ LeetCode &amp; Geeks for Geeks
 | [1207-unique-number-of-occurrences](https://github.com/Perfectionist0001/DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1357-apply-discount-every-n-orders](https://github.com/Perfectionist0001/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/Perfectionist0001/DSA/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2295-replace-elements-in-an-array](https://github.com/Perfectionist0001/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Perfectionist0001/DSA/tree/master/2301-match-substring-after-replacement) |
 | [2784-check-if-array-is-good](https://github.com/Perfectionist0001/DSA/tree/master/2784-check-if-array-is-good) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Perfectionist0001/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -439,6 +441,7 @@ LeetCode &amp; Geeks for Geeks
 | [1929-concatenation-of-array](https://github.com/Perfectionist0001/DSA/tree/master/1929-concatenation-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/Perfectionist0001/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Perfectionist0001/DSA/tree/master/2149-rearrange-array-elements-by-sign) |
+| [2295-replace-elements-in-an-array](https://github.com/Perfectionist0001/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Perfectionist0001/DSA/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Perfectionist0001/DSA/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
