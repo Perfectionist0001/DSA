@@ -144,6 +144,7 @@ LeetCode &amp; Geeks for Geeks
 | [3731-find-missing-elements](https://github.com/Perfectionist0001/DSA/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Perfectionist0001/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Perfectionist0001/DSA/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Perfectionist0001/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3934-smallest-unique-subarray](https://github.com/Perfectionist0001/DSA/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Perfectionist0001/DSA/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Backtracking
@@ -685,6 +686,7 @@ LeetCode &amp; Geeks for Geeks
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/Perfectionist0001/DSA/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/Perfectionist0001/DSA/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Rolling Hash
 |  |
 | ------- |
