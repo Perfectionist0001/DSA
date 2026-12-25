@@ -24,6 +24,7 @@ LeetCode &amp; Geeks for Geeks
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Perfectionist0001/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0509-fibonacci-number](https://github.com/Perfectionist0001/DSA/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/Perfectionist0001/DSA/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/Perfectionist0001/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1201-ugly-number-iii](https://github.com/Perfectionist0001/DSA/tree/master/1201-ugly-number-iii) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/Perfectionist0001/DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Perfectionist0001/DSA/tree/master/1352-product-of-the-last-k-numbers) |
@@ -238,6 +239,7 @@ LeetCode &amp; Geeks for Geeks
 | [0543-diameter-of-binary-tree](https://github.com/Perfectionist0001/DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Perfectionist0001/DSA/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Perfectionist0001/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/Perfectionist0001/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Perfectionist0001/DSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Perfectionist0001/DSA/tree/master/0743-network-delay-time) |
 | [0872-leaf-similar-trees](https://github.com/Perfectionist0001/DSA/tree/master/0872-leaf-similar-trees) |
@@ -262,6 +264,7 @@ LeetCode &amp; Geeks for Geeks
 | [0404-sum-of-left-leaves](https://github.com/Perfectionist0001/DSA/tree/master/0404-sum-of-left-leaves) |
 | [0547-number-of-provinces](https://github.com/Perfectionist0001/DSA/tree/master/0547-number-of-provinces) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Perfectionist0001/DSA/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [0672-bulb-switcher-ii](https://github.com/Perfectionist0001/DSA/tree/master/0672-bulb-switcher-ii) |
 | [0733-flood-fill](https://github.com/Perfectionist0001/DSA/tree/master/0733-flood-fill) |
 | [0743-network-delay-time](https://github.com/Perfectionist0001/DSA/tree/master/0743-network-delay-time) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Perfectionist0001/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
@@ -590,6 +593,7 @@ LeetCode &amp; Geeks for Geeks
 | [0222-count-complete-tree-nodes](https://github.com/Perfectionist0001/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/Perfectionist0001/DSA/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Perfectionist0001/DSA/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/Perfectionist0001/DSA/tree/master/0672-bulb-switcher-ii) |
 ## Greedy
 |  |
 | ------- |
