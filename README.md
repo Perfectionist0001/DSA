@@ -401,6 +401,7 @@ LeetCode &amp; Geeks for Geeks
 | [0209-minimum-size-subarray-sum](https://github.com/Perfectionist0001/DSA/tree/master/0209-minimum-size-subarray-sum) |
 | [0222-count-complete-tree-nodes](https://github.com/Perfectionist0001/DSA/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/Perfectionist0001/DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Perfectionist0001/DSA/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Perfectionist0001/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0456-132-pattern](https://github.com/Perfectionist0001/DSA/tree/master/0456-132-pattern) |
 | [1201-ugly-number-iii](https://github.com/Perfectionist0001/DSA/tree/master/1201-ugly-number-iii) |
@@ -773,4 +774,8 @@ LeetCode &amp; Geeks for Geeks
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Perfectionist0001/DSA/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Perfectionist0001/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
